@@ -70,13 +70,12 @@ plt.tight_layout()
 plt.show()
 ```
 # Output Waveform
-```
+
 <img width="1471" height="600" alt="image" src="https://github.com/user-attachments/assets/21c23952-b69b-4c48-8aec-b5c3c1cf8094" />
 <img width="1481" height="619" alt="image" src="https://github.com/user-attachments/assets/12230d9d-b68d-4917-81f4-c12a15d5d4b8" />
 
-```
 # Results
-```
+
 <img width="1471" height="600" alt="image" src="https://github.com/user-attachments/assets/21c23952-b69b-4c48-8aec-b5c3c1cf8094" />
 <img width="1481" height="619" alt="image" src="https://github.com/user-attachments/assets/12230d9d-b68d-4917-81f4-c12a15d5d4b8" />```
 # Hardware experiment output waveform.
